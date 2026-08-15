@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#eee6d7">
+<title>Mohamed & Anoud | Engagement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="page cover" id="cover">
+  <div class="cover-content">
+    <button class="enter" id="enterBtn">OPEN INVITATION <span>→</span></button>
+  </div>
+</section>
+
+<main>
+<section class="page welcome" id="welcome">
+  <div class="floating floating-one">✦</div>
+  <div class="floating floating-two">❧</div>
+  <div class="welcome-inner">
+    <p class="eyebrow reveal">WE WOULD LOVE TO CELEBRATE</p>
+    <p class="intro-script reveal delay-1">this special day with you</p>
+    <div class="names reveal delay-2">
+      <span>Mohamed</span><em>&</em><span>Anoud</span>
+    </div>
+    <div class="date-wrap reveal delay-3">
+      <span class="date-line"></span><p>21 · 08 · 2026</p><span class="date-line"></span>
+    </div>
+    <button class="next-btn reveal delay-3" data-next="story">SCROLL TO DISCOVER <span>↓</span></button>
+  </div>
+</section>
+
+<section class="page story" id="story">
+  <div class="story-top reveal">
+    <p class="eyebrow">A LITTLE LOOK BACK</p>
+    <h2>From school days...<br><i>to forever & always</i></h2>
+  </div>
+
+  <div class="memory-area reveal delay-1">
+    <div class="photo-placeholder">
+      <span>YOUR PHOTO HERE</span>
+      <small>Mohamed & Anoud · school days</small>
+    </div>
+  </div>
+
+  <p class="memory-note reveal delay-1">two little hearts, one beautiful future.</p>
+
+  <button class="story-scroll reveal delay-2" data-next="details" aria-label="Scroll to next slide">
+    <span class="story-scroll-text">SCROLL TO THE NEXT CHAPTER</span>
+    <span class="story-scroll-line"></span>
+    <span class="story-scroll-arrow">↓</span>
+  </button>
+</section>
+
+<section class="page details" id="details">
+  <div class="details-decor details-decor-one">✦</div>
+  <div class="details-decor details-decor-two">✦</div>
+  <div class="details-decor details-decor-three">❧</div>
+  <div class="details-inner">
+    <div class="date-badge reveal"><span>21</span><small>AUGUST</small><span>2026</span></div>
+    <p class="eyebrow reveal delay-1">SAVE THE DATE</p>
+    <h2 class="reveal delay-1">Join us for<br><i>our engagement</i></h2>
+    <p class="details-intro reveal delay-2">A beautiful evening awaits, and we would love to share it with you.</p>
+    <div class="countdown reveal delay-2">
+      <div><strong id="days">00</strong><span>DAYS</span></div><div><strong id="hours">00</strong><span>HOURS</span></div>
+      <div><strong id="minutes">00</strong><span>MINUTES</span></div><div><strong id="seconds">00</strong><span>SECONDS</span></div>
+    </div>
+    <div class="details-list reveal delay-2">
+      <div class="detail"><span>DATE</span><strong>Friday, 21 August 2026</strong></div>
+      <div class="detail"><span>TIME</span><strong>6:00 PM</strong></div>
+      <div class="detail"><span>VENUE</span><strong>Fleet Club Hotel El Gezirah</strong></div>
+    </div>
+    <a class="location-btn reveal delay-3" href="https://www.google.com/maps/search/?api=1&query=Fleet+Club+Hotel+El+Gezirah" target="_blank" rel="noopener">VIEW LOCATION ↗</a>
+    <div class="closing reveal delay-3"><div class="closing-line"></div><p class="with-love">With love,</p><p class="closing-names">Mohamed & Anoud</p></div>
+  </div>
+</section>
+</main>
+
+<nav class="dots" aria-label="Invitation pages">
+  <button class="active" data-page="cover"></button><button data-page="welcome"></button><button data-page="story"></button><button data-page="details"></button>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
